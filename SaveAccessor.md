@@ -46,3 +46,27 @@ The save accessor is your one stop shop for writing and reading your save data! 
 
 ### is_slot_exist(index: int)
 *Checks if a file exists for a specific save slot index, does not ensure the data inside is valid*
+
+***
+
+# Signals
+### save_slot_complete
+*Emitted when saving to a slot is completed successfully*
+
+### save_common_complete
+*Emitted when saving the common data is completed successfully*
+
+### load_slot_complete
+*Emitted when loading a slot is completed successfully*
+
+### load_common_complete
+*Emitted when loading the common data is completed successfully*
+
+### active_slot_changed
+*Emitted when the active_save_slot is updated to a new, different value*
+
+### save_error
+*Emitted when a save call fails*
+
+### load_error
+*Emitted when a load call fails*
