@@ -44,5 +44,5 @@ The save accessor is your one stop shop for writing and reading your save data! 
 ### is_active_slot_exist()
 *Checks if a file exists for the active save slot, does not ensure the data inside is valid*
 
-### is_slot_exist()
+### is_slot_exist(index: int)
 *Checks if a file exists for a specific save slot index, does not ensure the data inside is valid*
