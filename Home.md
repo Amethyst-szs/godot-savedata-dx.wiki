@@ -5,7 +5,12 @@ This plugin was created to avoid the issues with the usual JSON or Resource savi
 annoying copy-paste work, and using Resources has a major security vulnerability allowing arbitrary code execution.  
 
 ## Table of Contents
-- General usage
+- [General usage](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage)
+  - [Installing Plugin](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#installing-plugin)
+  - [Using SaveData menu](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#using-savedata-menu)
+    - [Inspector Mode](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#inspector-mode)
+    - [Slot Mode](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#slot-mode)
+    - [Common Mode](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#common-mode)
 - SaveHolder
 - SaveAccessor
 - Inspector
