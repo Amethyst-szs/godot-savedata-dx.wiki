@@ -19,4 +19,6 @@ To learn more about the tool, hop on down into these other pages!
   - [Reading from Disk](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveAccessor#reading-from-disk)
   - [Checking for saves on Disk](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveAccessor#checking-for-saves-on-disk)
   - [Signals](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveAccessor#signals)
-- SaveHolder
+- [SaveHolder](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveHolder)
+  - [Accessing Slot & Common](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveHolder#accessing-slot--common)
+  - [Reset Functions](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveHolder#reset-functions)
