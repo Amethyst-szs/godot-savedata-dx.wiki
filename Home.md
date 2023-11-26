@@ -13,9 +13,10 @@ To learn more about the tool, hop on down into these other pages!
     - [Inspector Mode](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#inspector-mode)
     - [Slot Mode](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#slot-mode)
     - [Common Mode](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#common-mode)
-- SaveAccessor
+- [SaveAccessor](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveAccessor)
   - [Active Save Slot](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveAccessor#active-save-slot)
   - [Writing to Disk](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveAccessor#writing-to-disk)
   - [Reading from Disk](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveAccessor#reading-from-disk)
   - [Checking for saves on Disk](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveAccessor#checking-for-saves-on-disk)
+  - [Signals](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/SaveAccessor#signals)
 - SaveHolder
