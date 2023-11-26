@@ -1,5 +1,5 @@
 # What is the SaveAccessor
-The save accessor is your one stop shop for writing and reading your save data! The whole thing can be managed by a couple extremely simple functions and signals, detailed below.
+The save accessor is your one stop shop for writing and reading your save data! When enabling the plugin, this class is registered as an autoload. The whole thing can be managed by a couple extremely simple functions and signals, detailed below.
 
 ***
 
