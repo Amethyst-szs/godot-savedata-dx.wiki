@@ -6,6 +6,7 @@ annoying copy-paste work, and using Resources has a major security vulnerability
 
 # Table of Contents
 To learn more about the tool, hop on down into these other pages!
+- [Core Concepts & FAQ](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/Core-concepts-&-FAQ)
 - [General usage](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage)
   - [Installing Plugin](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#installing-plugin)
   - [Using SaveData menu](https://github.com/Amethyst-szs/godot-savedata-dx/wiki/General-Usage#using-savedata-menu)
