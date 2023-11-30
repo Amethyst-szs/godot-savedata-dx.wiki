@@ -50,6 +50,12 @@ The save accessor is your one stop shop for writing and reading your save data! 
 ***
 
 # Signals
+### thread_busy
+*Emitted when the SaveAccessor starts reading/writing data on its thread*
+
+### thread_complete
+*Emitted when the current save or load is finished, regardless of success*
+
 ### save_slot_complete
 *Emitted when saving to a slot is completed successfully*
 
